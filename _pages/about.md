@@ -28,16 +28,16 @@ redirect_from:
 [//]: # (</div>)
 
 
-I am interested in buiding _smarter and more considerate AI assistant on wearable devices through reinforcement learning_.
+I am interested in buiding _smarter and more considerate AI assistant on wearable devices through reinforcement learning and large language models_.
 Previously, I worked at Huawei through the [TopMinds](https://career.huawei.com/reccampportal/portal5/topminds.html) Talent Program, and received my PhD from [Nanjing University](https://www.nju.edu.cn/) ([LAMDA Group](https://www.lamda.nju.edu.cn)), where I was very fortunate to be supervised by Prof. [Yang Yu](https://www.wolai.com/eyounx/dtR1MTyRXS5tP5Cex4KtdK) to conduct reinforcement learning research.
 Prior to that, I obtained B.E. from [UESTC](https://www.uestc.edu.cn).
 
 
 ## Research Overview
 
-Currently, I am exploring how to leverage RL and LLMs to build **_Personal Assistant_** that can proactively assist users, remember things and follow instructions. Specifically, my research includes:
+Currently, I am exploring how to leverage RL and LLMs to build **_Personal Assistant_** that can proactively assist users, remember things and complete instructions. Specifically, my research includes:
 
-- **Proactive AI**: data synthesis/selection/orchestration for building LLM-based domain agent.
+- **Proactive AI**: understand user, actively interact.
 - **Post-training**: effective training procedure to optimize domain LLM with RL.
 - **Instruction following**: follow users' query and execute the tasks on wearable devices.
 
